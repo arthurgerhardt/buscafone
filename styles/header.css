@@ -1,0 +1,49 @@
+/* ===== HEADER ===== */
+
+.header {
+    background-color: #676565;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center; /* Centraliza todo o conteúdo do header */
+}
+
+/* ===== NAV ===== */
+
+.buscafone {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Espaçamento entre título, logo e menu */
+}
+
+/* Título */
+.buscafone h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Logo */
+.buscafone img {
+    width: 40px;
+    height: 40px;
+}
+
+/* ===== MENU ===== */
+
+.buscafone ul {
+    list-style: none;
+    display: flex;
+    gap: 25px; /* Espaçamento entre os itens do menu */
+    margin: 0;
+    padding: 0;
+}
+
+.buscafone ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.buscafone ul li a:hover {
+    color: blue;
+}
